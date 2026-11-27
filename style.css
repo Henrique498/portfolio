@@ -759,3 +759,25 @@ section h2 {
     translate: none;
   }
 }
+
+/* ===== Status do formulário ===== */
+.btn-enviar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.form-status {
+  margin-top: 12px;
+  font-size: 14px;
+  min-height: 1.4em;
+}
+
+.form-status.ok {
+  color: var(--color-green);
+}
+
+.form-status.erro {
+  color: #ff5c5c;
+}
